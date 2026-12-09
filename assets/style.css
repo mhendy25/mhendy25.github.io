@@ -157,3 +157,5 @@ a.org img { display: inline-block; width: 17px; height: 17px; border-radius: 4px
 .paper-thumb.contain img { object-fit: contain; }
 .paper .title:is(span):hover { color: var(--text); }
 .awards .amt { color: var(--muted); }
+.tl-logo.spot img { object-fit: cover; object-position: left center; padding: 3px; }
+.tl-org a { color: inherit; }
