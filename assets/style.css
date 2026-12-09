@@ -150,3 +150,10 @@ footer .container { display: flex; justify-content: space-between; flex-wrap: wr
   .news li, .awards li { grid-template-columns: 1fr; gap: 0; }
   .brand { display: none; }
 }
+
+/* inline org logos in bio */
+a.org { white-space: nowrap; }
+a.org img { display: inline-block; width: 17px; height: 17px; border-radius: 4px; object-fit: contain; vertical-align: -3px; margin-right: 4px; background: #fff; }
+.paper-thumb.contain img { object-fit: contain; }
+.paper .title:is(span):hover { color: var(--text); }
+.awards .amt { color: var(--muted); }
